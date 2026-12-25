@@ -24,7 +24,7 @@ Brief: `qbexel-Eco-System/DOCS/briefs/komovoice-landing-page.md`.
   download; live listening; hand-over to a staff phone, or a message if nobody answers; Gemini Live or ElevenLabs;
   Bangla with English words, English on request; never claims to be a person when asked.
 - Marked "coming": the AutoMate connection and live order status from AutoMate. Status words are the same on all five
-  product pages: AutoMate `Live`, KomoBox `Live in AutoMate`, KomoVoice `Live`, KomoChat `Launching soon`, Eastrak
+  product pages: AutoMate `Live`, KomoBox `Live in AutoMate`, KomoVoice `Early access`, KomoChat `Launching soon`, Eastrak
   `Early access`. The family section lists all five. Contact email: business@qbexel.com. No
   uptime or answer-rate numbers (the line can go silent after quiet hours), no prices, invented numbers, reviews or
   logos. Names, numbers, calls and amounts in the pictures are examples and labelled so.
