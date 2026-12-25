@@ -22,10 +22,10 @@ const hind = Hind_Siliguri({
 
 const title = 'KomoVoice by Qbexel | AI phone agent for real phone calls, Bangla first';
 const description =
-  'KomoVoice is an AI phone agent on a real local phone line. It calls your customers to confirm cash-on-delivery orders, answers their calls about orders and delivery in natural Bangla, and hands the call to your team when someone asks for a person.';
+  'KomoVoice is an AI phone agent on a real local phone line, now in early access. It calls your customers to confirm cash-on-delivery orders, answers their calls about orders and delivery in natural Bangla, and hands the call to your team when someone asks for a person.';
 const shareTitle = 'KomoVoice: an AI phone agent that confirms orders by phone';
 const shareDescription =
-  'Real phone calls over local numbers, in natural Bangla. KomoVoice confirms cash-on-delivery orders, answers order questions and hands the call to a person when needed. Made by Qbexel in Bangladesh.';
+  'In early access: real phone calls over local numbers, in natural Bangla. KomoVoice confirms cash-on-delivery orders, answers order questions and hands the call to a person when needed. Made by Qbexel in Bangladesh.';
 
 // Link previews need absolute URLs. NEXT_PUBLIC_SITE_URL wins when set; otherwise the live address is used
 // (without this, Vercel falls back to its own *.vercel.app address).

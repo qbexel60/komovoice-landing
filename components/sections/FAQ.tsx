@@ -39,10 +39,6 @@ const FAQS = [
     a: 'Not yet. The connection is coming, so new AutoMate orders can be called without a list. Today KomoVoice calls the numbers you upload or type.',
   },
   {
-    q: 'Which AI does it use?',
-    a: 'It talks through Gemini Live from Google or ElevenLabs. You choose which one for each instruction.',
-  },
-  {
     q: 'How much does it cost?',
     a: 'There is no public price yet. Book a demo call and we will talk through your calls and the price with you.',
   },
